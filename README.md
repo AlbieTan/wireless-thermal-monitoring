@@ -50,6 +50,18 @@ The saved sketches and interface screenshots capture different stages of develop
 | Tandem configuration | Imported the building model, configured a temperature parameter and associated an incoming stream with a model element |
 | Physical testing | Recorded an ice-water check, indoor-air readings and trials on normal and cool-painted wall panels |
 
+### Early hardware and wireless trials
+
+| Arduino, RTD interface and ESP8266 shield | Close-up of the shield and sensor wiring |
+| --- | --- |
+| ![Early Arduino-based assembly connected to the MAX31865 RTD interface and ESP8266 shield](assets/images/early-arduino-rtd-assembly.png) | ![Close-up of the stacked Arduino and ESP8266 shield used in the earlier connectivity trials](assets/images/esp8266-shield-closeup.png) |
+
+| Blynk temperature trial | Enclosure before electronics installation |
+| --- | --- |
+| ![Archived Blynk dashboard showing online status and a temperature gauge during the earlier trial](assets/images/blynk-temperature-trial.png) | ![Polypropylene prototype enclosure before the electronics were fitted](assets/images/prototype-enclosure.png) |
+
+These images document the earlier shield-based development path and the enclosure used for the prototype. The NodeMCU/Azure firmware and assembled sensing device are documented separately above.
+
 ### Giving the readings a location
 
 | Model dashboard | Exploded building view and stream table |
@@ -57,6 +69,17 @@ The saved sketches and interface screenshots capture different stages of develop
 | ![Tandem dashboard with classified model components and a temperature parameter](assets/images/tandem-dashboard.png) | ![Exploded SBEL model with its configured stream list; several entries have no data](assets/images/tandem-exploded-model.png) |
 
 These are archived project screenshots, not a live public dashboard. Some entries shown in the stream table were unpopulated; their presence does not establish additional connected sensors or humidity monitoring.
+
+<details>
+<summary>Additional model views: interior and section inspection</summary>
+
+| Interior view | Section view |
+| --- | --- |
+| ![Interior perspective of the SBEL building model in the Tandem test facility](assets/images/tandem-interior-view.png) | ![Section inspection of the SBEL building model in the Tandem test facility](assets/images/tandem-section-view.png) |
+
+These views show the model environment explored during Tandem configuration; they are not additional sensing results.
+
+</details>
 
 ## Product decisions and learnings
 
@@ -81,6 +104,15 @@ The data archive contains five runs with 12 readings each, recorded at 10-second
 - The wall-panel runs recorded surface temperature alongside outdoor-air temperature. They document the test conditions without establishing cooling performance or energy savings.
 
 The [CSV and spreadsheet](data/README.md) retain all 60 recorded readings. These are short project trials, not evidence of long-term deployment reliability. The configured telemetry interval is also not a measured end-to-end latency guarantee.
+
+<details>
+<summary>View the original zero-point calibration table and graph</summary>
+
+![Original two-minute ice-water check showing the RTD readings and the reference thermometer readings](assets/images/zero-point-calibration.png)
+
+The chart corresponds to the `zero_point_check` rows in the data files. It records a one-point comparison in the project setup, rather than a full-range calibration certificate.
+
+</details>
 
 ## Technical files
 
