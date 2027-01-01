@@ -4,6 +4,8 @@ A wireless temperature-monitoring prototype connecting a physical RTD sensor to 
 
 **Status:** Completed prototype project, 2024. This repository preserves the available firmware, integration notes, model and test records.
 
+[My contribution](#my-contribution) · [Why link readings to the model](#product-decisions-and-learnings)
+
 | Physical sensing device | Temperature stream in Autodesk Tandem |
 | --- | --- |
 | ![RTD sensing device with its microcontroller and wiring housed in a polypropylene enclosure](assets/images/sensor-device.png) | ![Archived Tandem interface showing a temperature reading attached to the SBEL model and a historical chart](assets/images/tandem-temperature-stream.png) |
